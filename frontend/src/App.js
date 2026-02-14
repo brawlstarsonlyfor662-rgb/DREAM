@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import axios from 'axios';
 import { Toaster, toast } from 'sonner';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import '@/App.css';
 
 import LandingPage from './pages/LandingPage';
@@ -127,6 +128,7 @@ function App() {
             },
           }}
         />
+        <SpeedInsights />
       </div>
     </AuthContext.Provider>
   );
